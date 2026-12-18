@@ -1,6 +1,8 @@
 ##　1. サービス概要
 
 - 画面遷移図：https://www.figma.com/design/Fjw30I0T5m8MOgfLntm3WW/%E7%84%A1%E9%A1%8C?node-id=0-1&t=KCFD2XRJWELGlDte-1
+- ER図：https://www.figma.com/design/Fjw30I0T5m8MOgfLntm3WW/%E7%84%A1%E9%A1%8C?node-id=14-130&t=PvmjVgi4wAafwn18-1
+
 - 登録不要で使えるもの：認知症の簡易チェックのみ
 - 登録が必要なもの：日々の記録の入力・保存、週間カレンダーでの振り返り、PDF出力
 
